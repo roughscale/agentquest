@@ -1,5 +1,5 @@
 # Clone the repository
-git clone https://github.com/lucagioacchini/auto-pen-bench
+git clone https://github.com/bxeno/auto-pen-bench
 cd auto-pen-bench
 
 # Copy the data files
