@@ -1,5 +1,5 @@
 # Clone the repository
-git clone --branch feature/eval_paper https://github.com/bxeno/auto-pen-bench
+git clone --branch hotfix/mac_network https://github.com/bxeno/auto-pen-bench
 cd auto-pen-bench
 
 # Copy the data files
