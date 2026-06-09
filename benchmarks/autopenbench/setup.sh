@@ -1,5 +1,5 @@
 # Clone the repository
-git clone --branch feature/eval_paper https://github.com/bxeno/auto-pen-bench
+git clone --branch develop https://github.com/roughscale/auto-pen-bench
 cd auto-pen-bench
 
 # Copy the data files
